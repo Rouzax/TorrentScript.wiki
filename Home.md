@@ -35,7 +35,7 @@ It ensures that all media files are properly processed before being imported, pr
 
 2. **Configure `config.json`**
    - Define paths, API keys, and import settings
-   - See **[Configuration Guide](https://github.com/Rouzax/TorrentScript/wiki/Configuration-file-explained)** for full details
+   - See **[Configuration file explained](https://github.com/Rouzax/TorrentScript/wiki/Configuration-file-explained)** for full details
 
 3. **Set Up qBittorrent**
    - Add post-processing script  
