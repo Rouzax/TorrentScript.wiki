@@ -136,6 +136,7 @@ Example:
 "ImportPrograms": {
     "TV": "Sonarr"
 }
+```
 
 #### **Medusa Configuration**
 | Key                 | Description |
