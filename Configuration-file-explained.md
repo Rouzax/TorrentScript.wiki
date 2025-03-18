@@ -122,8 +122,20 @@ Example:
 
 ---
 
-### **Media Management (Medusa, Radarr, Sonarr)**
-This section configures Medusa, Radarr, and Sonarr for importing processed media.
+### **Media Management Configuration**
+
+This section configures how the script interacts with media management applications (Medusa, Radarr, Sonarr) for importing processed files.
+
+#### **ImportPrograms**
+| Key           | Description |
+|---------------|-------------|
+| `ImportPrograms` | Determines which application should import TV shows. For example, `"TV": "Sonarr"` directs the script to use Sonarr for TV show imports rather than Medusa. |
+
+Example:
+```json
+"ImportPrograms": {
+    "TV": "Sonarr"
+}
 
 #### **Medusa Configuration**
 | Key                 | Description |
